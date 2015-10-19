@@ -1,1 +1,1 @@
-Welcome to the RTMonitoringPaper wiki!
+![](http://web.ist.utl.pt/~ist162490/RTMonitoringPaper/DataSchemaOfEnergyMteringNetwork.png)
