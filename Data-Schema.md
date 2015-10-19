@@ -33,3 +33,6 @@ Reading** will also be persisted, meaning that the **energy metering data stream
 Whereas the relation **Datapoint Reading** is processed on-the-fly by the DSMS, instead of being
 persisted in the database. Meaning that the **energy metering Data Streams will be processed
 online**.
+
+_(**Appendix** of the conference paper "Real-Time Monitoring of Building\\Energy Metering Networks" submitted to the “32nd IEEE International Conference on Data Engineering, ICDE 2016, Helsinki, Finland (May 2016)”, with the title:_
+_“Real-Time Monitoring of Building Energy Metering Networks”)_
