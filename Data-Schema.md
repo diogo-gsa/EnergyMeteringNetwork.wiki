@@ -1,4 +1,4 @@
-# Data Schema of Building Energy Metering Network
+# Data Schema of the Building Energy Metering Network
 ![](http://web.ist.utl.pt/~ist162490/RTMonitoringPaper/DataSchemaOfEnergyMteringNetworks.png)
 
 The **Data Schema** specifies the data structure that will be manipulated by the Data Processing Architecture. More specifically, it describes how the entities of the Data Acquisition domain relate each other,
