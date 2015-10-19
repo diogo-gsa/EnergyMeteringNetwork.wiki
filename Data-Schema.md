@@ -20,3 +20,16 @@ In the case of this work, given the existence of three datapoints per device (th
 each measurement that is produced by a device is composed by three data stream tuples. Each
 one of the three datapoint readings is described by a timestamp, that will be the same for the three
 tuples belonging to the same measurement, and by the tuple’s value for each phase.
+
+The manner how the data schema is addressed depends on the type of query engine that
+supports the Data Processing Architecture. Being the different approaches of addressing this data
+schema strongly related with the main concern of this work:
+
+* In the **DBMS Based Solution**, all six entities are persisted in the database. This is the most
+suitable approach for the five static data relations. However, streaming data relation **Datapoint
+Reading** will also be persisted, meaning that the **energy metering data streams will be processed offline**.
+
+* In the **DSMS Based Solution**, just the five static data relations are persisted in the database.
+Whereas the relation **Datapoint Reading** is processed on-the-fly by the DSMS, instead of being
+persisted in the database. Meaning that the **energy metering Data Streams will be processed
+online**.
