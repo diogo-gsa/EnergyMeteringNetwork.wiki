@@ -37,4 +37,4 @@ online**.
 
 ***
 
-_**Appendix** of the conference paper: **"Real-Time Monitoring of Building Energy Metering Networks"**, submitted to the “32nd IEEE International Conference on Data Engineering, **ICDE 2016**, Helsinki, Finland (May 2016)”_
+_**Appendix** of the conference paper: **"Real-Time Monitoring of Building Energy Metering Networks"**, submitted to the “32nd IEEE International Conference on Data Engineering, **ICDE 2016**, Helsinki, Finland (May 2016)”_.
