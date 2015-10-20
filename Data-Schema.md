@@ -30,7 +30,7 @@ Reading** will also be persisted, meaning that the **energy metering data stream
 
 * In the **DSMS Based Solution**, just the five static data relations are persisted in the database.
 Whereas the relation **Datapoint Reading** is processed on-the-fly by the DSMS, instead of being
-persisted in the database. Meaning that the **energy metering Data Streams will be processed
+persisted in the database. Meaning that the **energy metering data streams will be processed
 online**.
 
 
