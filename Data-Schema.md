@@ -36,4 +36,4 @@ online**.
 
 ***
 
-_**Appendix** of the conference paper: **"Real-Time Monitoring of Building Energy Metering Networks"**, (Anjos et al. 2015)._
+_**Appendix** of the conference paper: **"Real-Time Monitoring of Building Energy Metering Networks"**, (Anjos et al., 2015)._
